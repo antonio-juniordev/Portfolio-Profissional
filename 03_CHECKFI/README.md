@@ -1,7 +1,9 @@
 # CheckFi 2.6.2
-### Conciliação Financeira Empresarial
+## Conciliação Financeira Empresarial
 
 **Tecnologia aplicada à gestão financeira, controle e rastreabilidade de operações.**
+
+![Dashboard do CheckFi](imagens/dashboard.png)
 
 ## Sobre o projeto
 
@@ -20,86 +22,80 @@ A solução foi concebida a partir de desafios reais da rotina financeira empres
 
 ## Principais funcionalidades
 
-### Conciliação financeira
-- Importação de arquivos financeiros.
-- Processamento de lançamentos internos e bancários.
-- Identificação de correspondências e divergências.
-- Organização dos resultados da conciliação.
+### 1. Dashboard executivo
 
-### Gestão de pendências
-- Identificação de lançamentos não conciliados.
-- Tratamento de divergências.
-- Registro de justificativas.
-- Acompanhamento da situação dos itens.
+Visão consolidada dos processos financeiros, com indicadores, gráficos e filtros para acompanhamento dos resultados.
 
-### Controle e auditoria
-- Histórico de operações.
-- Registro de justificativas e ajustes.
-- Rastreabilidade dos procedimentos realizados.
-- Organização das informações para conferência.
+![Dashboard](imagens/dashboard.png)
 
-### Relatórios e indicadores
-- Relatórios de conciliação.
-- Acompanhamento de itens conciliados, pendentes e justificados.
-- Indicadores financeiros.
-- Filtros por período, banco e conta.
+### 2. Nova conciliação
+
+Fluxo estruturado para criação de processos, importação de arquivos, mapeamento de colunas, validação e execução.
+
+![Nova conciliação](imagens/nova-conciliacao.png)
+
+### 3. Conferência e tratamento de pendências
+
+Identificação de lançamentos sem correspondência, divergências de valores e situações que exigem análise do usuário.
+
+![Tratamento de pendências](imagens/tratamento-pendencias.png)
+
+### 4. Relatórios financeiros
+
+Consulta de indicadores, resultados e lançamentos, com filtros e recursos de exportação.
+
+![Relatórios](imagens/relatorios.png)
+
+### 5. Contas bancárias
+
+Cadastro e gerenciamento das contas utilizadas nos processos de conciliação.
+
+![Contas bancárias](imagens/contas-bancarias.png)
+
+### 6. Histórico e auditoria
+
+Registro das operações realizadas, permitindo acompanhar ações, processos e alterações relevantes.
+
+![Histórico e auditoria](imagens/historico-auditoria.png)
+
+### 7. Configurações
+
+Parâmetros de conciliação, importação, segurança e funcionamento do sistema.
+
+![Configurações](imagens/configuracoes.png)
+
+### 8. Acesso ao sistema
+
+Tela de autenticação para acesso ao ambiente local protegido.
+
+![Tela de login](imagens/login.png)
 
 ## Tecnologias utilizadas
 
-| Tecnologia | Aplicação |
-|---|---|
-| Python | Linguagem de desenvolvimento |
-| CustomTkinter | Interface gráfica desktop |
-| SQLite | Banco de dados local |
-| ReportLab | Geração de relatórios PDF |
-| OpenPyXL | Manipulação de planilhas Excel |
-| PyInstaller | Empacotamento da aplicação para Windows |
+- **Python:** linguagem principal da aplicação.
+- **CustomTkinter:** construção da interface desktop.
+- **SQLite:** armazenamento local de dados.
+- **ReportLab:** geração de relatórios em PDF.
+- **OpenPyXL:** processamento de arquivos Excel.
 
-## Arquitetura da solução
+## Participação no projeto
 
-Aplicação desktop com interface gráfica, processamento das informações financeiras e armazenamento local em banco de dados SQLite.
+Atuação na concepção da solução, levantamento de requisitos, definição de regras de negócio, estruturação dos processos financeiros, organização das funcionalidades e validação funcional.
 
-O fluxo geral contempla:
+O desenvolvimento contou com apoio de ferramentas de Inteligência Artificial, utilizadas como suporte à construção e evolução da aplicação.
 
-1. Importação dos arquivos financeiros.
-2. Leitura e processamento dos lançamentos.
-3. Comparação entre registros internos e bancários.
-4. Identificação de correspondências e divergências.
-5. Tratamento de pendências e justificativas.
-6. Registro das operações e geração de relatórios.
+## Versão e distribuição
 
-## Desenvolvimento e participação
+**Versão:** 2.6.2  
+**Plataforma:** Windows  
+**Formato:** Aplicação desktop empacotada.
 
-O projeto envolveu a concepção de uma solução tecnológica orientada a necessidades reais da gestão financeira empresarial.
+O código-fonte é mantido em repositório privado. Esta documentação integra o portfólio público do projeto.
 
-**Principais atividades:**
+## Resultado
 
-- Idealização e planejamento do produto.
-- Levantamento de requisitos funcionais.
-- Tradução de regras financeiras em funcionalidades.
-- Definição dos fluxos de conciliação.
-- Estruturação de controles e processos.
-- Testes e validação funcional.
-- Evolução do produto com apoio de ferramentas de Inteligência Artificial.
-
-## Versão do projeto
-
-**Versão atual: 2.6.2**
-
-Aplicação empacotada para ambiente Windows, com distribuição por meio de pacote executável.
-
-## Relação entre negócio e tecnologia
-
-O CheckFi representa a aplicação prática da experiência em finanças e processos empresariais no desenvolvimento de uma solução tecnológica.
-
-O projeto demonstra como o conhecimento operacional pode ser transformado em requisitos, regras de negócio e funcionalidades de software.
-
-## Disponibilidade
-
-O código-fonte e o repositório de desenvolvimento são privados.
-
-Este documento apresenta as características e funcionalidades do produto para fins de portfólio profissional, sem disponibilizar componentes proprietários da aplicação.
+O CheckFi demonstra como a combinação entre conhecimento de processos financeiros e tecnologia pode transformar uma rotina operacional em uma solução estruturada, com maior organização, controle e rastreabilidade.
 
 ---
 
-**Projeto desenvolvido na interseção entre Finanças, Processos e Tecnologia.**
+**Projeto desenvolvido como iniciativa de tecnologia aplicada a negócios.**
