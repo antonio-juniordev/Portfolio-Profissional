@@ -1,6 +1,6 @@
 # Antonio Junior
 
-### Business & Technology | Finanças, Dados e IA
+### Business & Technology | Finanças, Processos, Dados e Inteligência Artificial
 
 Profissional com mais de 15 anos de experiência na área financeira, com trajetória construída em operações empresariais, tesouraria, controles financeiros e melhoria de processos.
 
@@ -8,9 +8,9 @@ Ao longo da minha carreira, desenvolvi uma visão prática sobre o funcionamento
 
 Atualmente, curso Análise e Desenvolvimento de Sistemas e direciono meus estudos e projetos para tecnologia aplicada aos negócios, explorando programação, análise de dados, automação e Inteligência Artificial.
 
-Meu interesse está em conectar conhecimento de negócio, visão analítica e tecnologia para desenvolver soluções que contribuam para resolver problemas reais.
+Meu interesse está em conectar conhecimento de negócio, visão analítica e tecnologia para desenvolver soluções que resolvam problemas reais, simplifiquem operações e apoiem a tomada de decisão.
 
-**Áreas de interesse:** Negócios | Finanças | Processos | Dados | Automação | Inteligência Artificial
+**Áreas de interesse:** Negócios | Finanças | Processos | Tecnologia | Dados | Automação | Inteligência Artificial
 
 ---
 
@@ -50,8 +50,6 @@ Atuação como Key User em projetos de implantação e migração de sistemas ER
 - MBA em Gestão de Negócios, Finanças e Controladoria — UNICEP (2020).
 - Análise e Desenvolvimento de Sistemas — Faculdade Impacta (em andamento, previsão de conclusão em 2029).
 
----
-
 ## Formação complementar
 
 - Introdução ao Machine Learning com Python — USP/ESALQ.
@@ -63,7 +61,7 @@ Atuação como Key User em projetos de implantação e migração de sistemas ER
 
 ---
 
-## Projetos de tecnologia e Inteligência Artificial
+## Projetos de tecnologia e soluções para negócios
 
 ### 01. Optivra Pro — Sistema de Gestão
 
@@ -79,11 +77,61 @@ Aplicação desktop desenvolvida em Python para centralização de cadastros, re
 
 **Tecnologias:** Python, Tkinter, SQLite, ReportLab e OpenPyXL.
 
-**Participação no projeto:**
+**Participação no projeto:** Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
 
-Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
+### 02. CheckFi 2.6.2 — Conciliação Financeira Empresarial
 
-### 02. Agentes personalizados de Inteligência Artificial
+Aplicação desktop desenvolvida para apoiar processos de conciliação financeira, controle de lançamentos e identificação de divergências entre registros internos e extratos bancários.
+
+O projeto transforma uma rotina financeira operacional em um processo estruturado, com mecanismos de conferência, tratamento de pendências e rastreabilidade.
+
+**Principais funcionalidades:**
+
+- Importação e processamento de arquivos financeiros.
+- Conciliação de lançamentos internos e bancários.
+- Identificação de divergências e pendências.
+- Tratamento de diferenças com justificativas.
+- Gestão de contas bancárias e classificações.
+- Auditoria e histórico de operações.
+- Relatórios financeiros e acompanhamento dos resultados.
+- Filtros por período, banco e conta.
+
+**Tecnologias:** Python, CustomTkinter, SQLite, ReportLab e OpenPyXL.
+
+**Versão:** 2.6.2 — aplicação empacotada para Windows.
+
+**Participação no projeto:** Concepção da solução, levantamento de requisitos, definição das regras de negócio, estruturação dos processos financeiros, validação funcional e evolução do produto com apoio de Inteligência Artificial.
+
+**Repositório:** Código-fonte mantido em ambiente privado.
+
+### 03. Analisador Automático de CNPJ — Automação e IA
+
+Automação desenvolvida com Make, BrasilAPI, Google Sheets e Google Gemini para apoiar a análise cadastral de empresas.
+
+A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados cadastrais por meio de uma API, encaminha as informações para análise com IA e registra o parecer gerado.
+
+**Fluxo da automação:**
+
+1. Identificação de uma nova linha no Google Sheets.
+2. Consulta cadastral por meio da BrasilAPI.
+3. Processamento das informações com Google Gemini.
+4. Geração de parecer analítico.
+5. Atualização automática da planilha.
+
+**Tecnologias:** Make, BrasilAPI, Google Sheets, HTTP e Google Gemini.
+
+**Aplicações práticas:**
+
+- Análise cadastral de fornecedores e clientes.
+- Triagem inicial de informações para compliance.
+- Apoio a processos de onboarding.
+- Organização e padronização de análises cadastrais.
+
+**Participação no projeto:** Planejamento do fluxo, integração de serviços, configuração de automações, elaboração de instruções para IA e validação dos resultados.
+
+**[Acessar repositório do projeto no GitHub](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)**
+
+### 04. Agentes personalizados de Inteligência Artificial
 
 Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
 
@@ -93,12 +141,6 @@ Criação e configuração de assistentes de IA especializados para diferentes c
 - **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
 - **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
 - **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
-
-### 03. Automação e soluções digitais
-
-Exploração de projetos voltados à organização de informações, tratamento de dados, otimização de rotinas e aplicação de tecnologia em processos operacionais.
-
-Interesse no desenvolvimento de soluções que conectem necessidades empresariais a ferramentas tecnológicas.
 
 ---
 
@@ -121,14 +163,16 @@ Interesse no desenvolvimento de soluções que conectem necessidades empresariai
 - Python.
 - SQLite.
 - Git e GitHub.
+- Integração de APIs REST.
 
-### Inteligência Artificial
+### Inteligência Artificial e automação
 
 - Criação e configuração de agentes personalizados.
-- Engenharia de instruções (prompts).
+- Engenharia de prompts.
 - Inteligência Artificial generativa aplicada a negócios.
 - Desenvolvimento assistido por IA.
-- Exploração de automações e soluções digitais.
+- Automação de processos com Make.
+- Integração de serviços e plataformas digitais.
 
 ---
 
@@ -136,14 +180,14 @@ Interesse no desenvolvimento de soluções que conectem necessidades empresariai
 
 Minha atuação está na interseção entre negócios, processos e tecnologia.
 
-A experiência na área financeira me proporcionou contato direto com desafios operacionais, controles, sistemas e necessidades empresariais. Atualmente, busco ampliar essa experiência por meio da tecnologia, dos dados e da Inteligência Artificial.
+A experiência na área financeira me proporcionou contato direto com desafios operacionais, controles, sistemas e necessidades empresariais. Atualmente, busco ampliar essa experiência por meio da tecnologia, dos dados, da automação e da Inteligência Artificial.
 
 Acredito que a tecnologia gera valor quando resolve problemas concretos. Por isso, meu interesse está em compreender necessidades, identificar oportunidades de melhoria e desenvolver soluções digitais que simplifiquem operações, organizem informações e apoiem a tomada de decisão.
 
 **Antonio Junior**
 
-Business & Technology | Finanças, Dados e IA
+Business & Technology | Finanças, Processos, Dados e IA
 
 ---
 
-*Este portfólio reúne minha trajetória profissional, formação e projetos desenvolvidos ou explorados na conexão entre negócios e tecnologia.*
+*Este portfólio reúne minha trajetória profissional, formação e projetos desenvolvidos na conexão entre negócios e tecnologia.*
