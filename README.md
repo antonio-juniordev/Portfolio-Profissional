@@ -79,7 +79,18 @@ Aplicação desktop desenvolvida em Python para centralização de cadastros, re
 
 **Participação no projeto:** Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
 
-### 02. CheckFi 2.6.2 — Conciliação Financeira Empresarial
+### 02. Agentes personalizados de Inteligência Artificial
+
+Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
+
+**Projetos desenvolvidos:**
+
+- **Tutor ADS Impacta:** apoio à aprendizagem, explicação de conteúdos e estudos acadêmicos.
+- **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
+- **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
+- **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
+
+### 03. CheckFi 2.6.2 — Conciliação Financeira Empresarial
 
 Aplicação desktop desenvolvida para apoiar processos de conciliação financeira, controle de lançamentos e identificação de divergências entre registros internos e extratos bancários.
 
@@ -104,7 +115,7 @@ O projeto transforma uma rotina financeira operacional em um processo estruturad
 
 **Repositório:** Código-fonte mantido em ambiente privado.
 
-### 03. Analisador Automático de CNPJ — Automação e IA
+### 04. Analisador Automático de CNPJ — Automação e IA
 
 Automação desenvolvida com Make, BrasilAPI, Google Sheets e Google Gemini para apoiar a análise cadastral de empresas.
 
@@ -130,17 +141,6 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 **Participação no projeto:** Planejamento do fluxo, integração de serviços, configuração de automações, elaboração de instruções para IA e validação dos resultados.
 
 **[Acessar repositório do projeto no GitHub](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)**
-
-### 04. Agentes personalizados de Inteligência Artificial
-
-Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
-
-**Projetos desenvolvidos:**
-
-- **Tutor ADS Impacta:** apoio à aprendizagem, explicação de conteúdos e estudos acadêmicos.
-- **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
-- **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
-- **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
 
 ---
 
