@@ -21,11 +21,13 @@ Meu interesse está em conectar conhecimento de negócio, visão analítica e te
 Trajetória profissional construída em uma empresa de médio porte, com operações nos segmentos de abastecimento, alimentação, hotelaria e administração de condomínio operacional.
 
 **Evolução profissional:**
+
 - Auxiliar Administrativo/Financeiro | 2010–2015
 - Analista Financeiro Pleno | 2015–2021
 - Analista Financeiro Sênior | 2021–2025
 
 **Principais áreas de atuação:**
+
 - Tesouraria e fluxo de caixa.
 - Contas a pagar e receber.
 - Conciliações bancárias e financeiras.
@@ -61,11 +63,14 @@ Atuação como Key User em projetos de implantação e migração de sistemas ER
 
 ## Projetos de tecnologia e soluções para negócios
 
+Projetos que demonstram a aplicação de tecnologia, automação e Inteligência Artificial na resolução de desafios empresariais.
+
 ### 01. Optivra Pro — Sistema de Gestão
 
 Aplicação desktop desenvolvida em Python para centralização de cadastros, registros, acompanhamento de processos e geração de documentos e relatórios.
 
 **Principais recursos:**
+
 - Cadastro e organização de informações.
 - Registro e consulta de dados.
 - Acompanhamento de processos.
@@ -76,15 +81,20 @@ Aplicação desktop desenvolvida em Python para centralização de cadastros, re
 
 **Participação no projeto:** Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
 
+**[Acessar documentação do Optivra Pro](01_OPTIVRA_PRO/)**
+
 ### 02. Agentes personalizados de Inteligência Artificial
 
 Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
 
 **Projetos desenvolvidos:**
+
 - **Tutor ADS Impacta:** apoio à aprendizagem, explicação de conteúdos e estudos acadêmicos.
 - **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
 - **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
 - **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
+
+**[Acessar projetos de agentes de IA](02_AGENTES_IA/)**
 
 ### 03. CheckFi 2.6.2 — Conciliação Financeira Empresarial
 
@@ -93,6 +103,7 @@ Aplicação desktop desenvolvida para apoiar processos de conciliação financei
 O projeto transforma uma rotina financeira operacional em um processo estruturado, com mecanismos de conferência, tratamento de pendências e rastreabilidade.
 
 **Principais funcionalidades:**
+
 - Importação e processamento de arquivos financeiros.
 - Conciliação de lançamentos internos e bancários.
 - Identificação de divergências e pendências.
@@ -110,6 +121,8 @@ O projeto transforma uma rotina financeira operacional em um processo estruturad
 
 **Repositório:** Código-fonte mantido em ambiente privado.
 
+**[Acessar documentação do CheckFi](03_CHECKFI/)**
+
 ### 04. Analisador Automático de CNPJ — Automação e IA
 
 Automação desenvolvida com Make, BrasilAPI, Google Sheets e Google Gemini para apoiar a análise cadastral de empresas.
@@ -117,6 +130,7 @@ Automação desenvolvida com Make, BrasilAPI, Google Sheets e Google Gemini para
 A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados cadastrais por meio de uma API, encaminha as informações para análise com IA e registra o parecer gerado.
 
 **Fluxo da automação:**
+
 1. Identificação de uma nova linha no Google Sheets.
 2. Consulta cadastral por meio da BrasilAPI.
 3. Processamento das informações com Google Gemini.
@@ -126,12 +140,15 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 **Tecnologias:** Make, BrasilAPI, Google Sheets, HTTP e Google Gemini.
 
 **Aplicações práticas:**
+
 - Análise cadastral de fornecedores e clientes.
 - Triagem inicial de informações para compliance.
 - Apoio a processos de onboarding.
 - Organização e padronização de análises cadastrais.
 
 **Participação no projeto:** Planejamento do fluxo, integração de serviços, configuração de automações, elaboração de instruções para IA e validação dos resultados.
+
+**[Acessar documentação do Analisador CNPJ](04_ANALISADOR_CNPJ/)**
 
 **[Acessar repositório do projeto no GitHub](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)**
 
@@ -140,6 +157,7 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 ## Competências e ferramentas
 
 ### Negócios e processos
+
 - Gestão financeira e tesouraria.
 - Contas a pagar e receber.
 - Fluxo de caixa e conciliações.
@@ -148,6 +166,7 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 - Sistemas ERP e atuação como Key User.
 
 ### Tecnologia e dados
+
 - Excel avançado.
 - Power BI.
 - SQL.
@@ -157,6 +176,7 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 - Integração de APIs REST.
 
 ### Inteligência Artificial e automação
+
 - Criação e configuração de agentes personalizados.
 - Engenharia de prompts.
 - Inteligência Artificial generativa aplicada a negócios.
@@ -174,10 +194,10 @@ A experiência na área financeira me proporcionou contato direto com desafios o
 
 Acredito que a tecnologia gera valor quando resolve problemas concretos. Por isso, meu interesse está em compreender necessidades, identificar oportunidades de melhoria e desenvolver soluções digitais que simplifiquem operações, organizem informações e apoiem a tomada de decisão.
 
+---
+
 **Antonio Junior**
 
 Business & Technology | Finanças, Processos, Dados e IA
-
----
 
 *Este portfólio reúne minha trajetória profissional, formação e projetos desenvolvidos na conexão entre negócios e tecnologia.*
