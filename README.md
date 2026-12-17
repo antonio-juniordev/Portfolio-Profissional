@@ -61,19 +61,27 @@ Atuação como Key User em projetos de implantação e migração de sistemas ER
 
 ---
 
-## Projetos de tecnologia e soluções para negócios
+# Projetos de tecnologia e soluções para negócios
 
-Projetos que demonstram a aplicação de tecnologia, automação e Inteligência Artificial na resolução de desafios empresariais.
+Projetos que demonstram a aplicação prática de tecnologia, automação e Inteligência Artificial na resolução de desafios empresariais.
 
-### 01. Optivra Pro — Sistema de Gestão
+## 01. Optivra Pro — Sistema de Gestão
+
+**Sistema desenvolvido | Aplicação em uso**
 
 Aplicação desktop desenvolvida em Python para centralização de cadastros, registros, acompanhamento de processos e geração de documentos e relatórios.
+
+O Optivra Pro foi concebido a partir da identificação de necessidades operacionais, transformando rotinas e controles dispersos em uma aplicação estruturada, atualmente utilizada por usuário.
+
+![Optivra Pro - Tela inicial](01_OPTIVRA_PRO/01_OPTIVRA_PRO/imagens/01-tela-inicial.png)
 
 **Principais recursos:**
 
 - Cadastro e organização de informações.
 - Registro e consulta de dados.
 - Acompanhamento de processos.
+- Gestão de consultas e prontuários.
+- Controle de pós-consulta e retornos.
 - Geração de documentos e relatórios.
 - Armazenamento local em banco de dados.
 
@@ -81,30 +89,19 @@ Aplicação desktop desenvolvida em Python para centralização de cadastros, re
 
 **Participação no projeto:** Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
 
-[**Acessar documentação do Optivra Pro**](01_OPTIVRA_PRO/README.md)
+[**Acessar pasta e documentação do Optivra Pro**](01_OPTIVRA_PRO/)
 
-### 02. Agentes personalizados de Inteligência Artificial
+---
 
-Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
+## 02. CheckFi 2.6.2 — Conciliação Financeira Empresarial
 
-**Projetos desenvolvidos:**
-
-- **Tutor ADS Impacta:** apoio à aprendizagem, explicação de conteúdos e estudos acadêmicos.
-- **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
-- **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
-- **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
-
-[**Acessar projetos de agentes de IA**](02_AGENTES_IA/README.md)
-
-### 03. CheckFi 2.6.2 — Conciliação Financeira Empresarial
-
-**Projeto em destaque**
+**Produto desenvolvido | Versão para Windows**
 
 Aplicação desktop desenvolvida para apoiar processos de conciliação financeira, controle de lançamentos e identificação de divergências entre registros internos e extratos bancários.
 
-![CheckFi 2.6.2 — Dashboard executivo](03_CHECKFI/imagens/dashboard.png)
+O projeto transforma uma rotina financeira operacional em um processo estruturado, com mecanismos de conferência, tratamento de pendências, auditoria e rastreabilidade.
 
-O projeto transforma uma rotina financeira operacional em um processo estruturado, com mecanismos de conferência, tratamento de pendências e rastreabilidade.
+![CheckFi - Dashboard executivo](03_CHECKFI/imagens/dashboard.png)
 
 **Principais funcionalidades:**
 
@@ -123,11 +120,17 @@ O projeto transforma uma rotina financeira operacional em um processo estruturad
 
 **Participação no projeto:** Concepção da solução, levantamento de requisitos, definição das regras de negócio, estruturação dos processos financeiros, validação funcional e evolução do produto com apoio de Inteligência Artificial.
 
-**Distribuição:** Aplicação Windows disponibilizada em pacote de instalação. Código-fonte mantido em repositório privado.
+**Repositório:** Código-fonte mantido em ambiente privado.
 
-[**Conhecer o CheckFi e visualizar as telas do sistema**](03_CHECKFI/README.md)
+[**Acessar documentação e galeria de imagens do CheckFi**](03_CHECKFI/README.md)
 
-### 04. Analisador Automático de CNPJ — Automação e IA
+[**Acessar versão do CheckFi para Windows**](https://github.com/antonio-juniordev/CheckFi/releases/latest)
+
+---
+
+## 03. Analisador Automático de CNPJ — Automação e IA
+
+**Automação de processos | Integração de serviços**
 
 Automação desenvolvida com Make, BrasilAPI, Google Sheets e Google Gemini para apoiar a análise cadastral de empresas.
 
@@ -155,6 +158,21 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 [**Acessar documentação do Analisador CNPJ**](04_ANALISADOR_CNPJ/README.md)
 
 [**Acessar repositório do projeto no GitHub**](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)
+
+---
+
+## 04. Agentes personalizados de Inteligência Artificial
+
+Criação e configuração de assistentes de IA especializados para diferentes contextos, explorando aplicações práticas da inteligência artificial generativa.
+
+**Projetos desenvolvidos:**
+
+- **Tutor ADS Impacta:** apoio à aprendizagem, explicação de conteúdos e estudos acadêmicos.
+- **Nutri Performance IA:** assistente voltado à organização de informações sobre nutrição e desempenho esportivo.
+- **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
+- **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
+
+[**Acessar projetos de agentes de IA**](02_AGENTES_IA/)
 
 ---
 
