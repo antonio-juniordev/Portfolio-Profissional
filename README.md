@@ -81,7 +81,7 @@ Aplicação desktop desenvolvida em Python para centralização de cadastros, re
 
 **Participação no projeto:** Idealização da solução, levantamento de necessidades, organização de dados, definição de funcionalidades, testes e validação, com apoio de ferramentas de Inteligência Artificial no desenvolvimento.
 
-**[Acessar documentação do Optivra Pro](01_OPTIVRA_PRO/)**
+[**Acessar documentação do Optivra Pro**](01_OPTIVRA_PRO/README.md)
 
 ### 02. Agentes personalizados de Inteligência Artificial
 
@@ -94,11 +94,15 @@ Criação e configuração de assistentes de IA especializados para diferentes c
 - **Leão Fiscal Inteligente:** assistente para orientação e esclarecimento de temas relacionados ao Imposto de Renda e MEI.
 - **Especialista em Recolocação Profissional:** apoio à elaboração de currículos, análise de compatibilidade ATS, LinkedIn e estratégias de carreira.
 
-**[Acessar projetos de agentes de IA](02_AGENTES_IA/)**
+[**Acessar projetos de agentes de IA**](02_AGENTES_IA/README.md)
 
 ### 03. CheckFi 2.6.2 — Conciliação Financeira Empresarial
 
+**Projeto em destaque**
+
 Aplicação desktop desenvolvida para apoiar processos de conciliação financeira, controle de lançamentos e identificação de divergências entre registros internos e extratos bancários.
+
+![CheckFi 2.6.2 — Dashboard executivo](03_CHECKFI/imagens/dashboard.png)
 
 O projeto transforma uma rotina financeira operacional em um processo estruturado, com mecanismos de conferência, tratamento de pendências e rastreabilidade.
 
@@ -119,9 +123,9 @@ O projeto transforma uma rotina financeira operacional em um processo estruturad
 
 **Participação no projeto:** Concepção da solução, levantamento de requisitos, definição das regras de negócio, estruturação dos processos financeiros, validação funcional e evolução do produto com apoio de Inteligência Artificial.
 
-**Repositório:** Código-fonte mantido em ambiente privado.
+**Distribuição:** Aplicação Windows disponibilizada em pacote de instalação. Código-fonte mantido em repositório privado.
 
-**[Acessar documentação do CheckFi](03_CHECKFI/)**
+[**Conhecer o CheckFi e visualizar as telas do sistema**](03_CHECKFI/README.md)
 
 ### 04. Analisador Automático de CNPJ — Automação e IA
 
@@ -148,9 +152,9 @@ A solução recebe um CNPJ em uma planilha, consulta automaticamente os dados ca
 
 **Participação no projeto:** Planejamento do fluxo, integração de serviços, configuração de automações, elaboração de instruções para IA e validação dos resultados.
 
-**[Acessar documentação do Analisador CNPJ](04_ANALISADOR_CNPJ/)**
+[**Acessar documentação do Analisador CNPJ**](04_ANALISADOR_CNPJ/README.md)
 
-**[Acessar repositório do projeto no GitHub](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)**
+[**Acessar repositório do projeto no GitHub**](https://github.com/antonio-juniordev/Analisador-Automatico-CNPJ)
 
 ---
 
